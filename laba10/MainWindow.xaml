@@ -1,0 +1,199 @@
+﻿<Window x:Class="laba10.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Регистрация менеджера" Height="900" Width="500"
+        WindowStartupLocation="CenterScreen">
+
+    <Window.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#141422" Offset="0.0"/>
+            <GradientStop Color="#252540" Offset="0.5"/>
+            <GradientStop Color="#0A0A12" Offset="1.0"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+    <Window.Resources>
+        <Style TargetType="TextBox" x:Key="InputStyle">
+            <Setter Property="Background" Value="#3A3A4A"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#4A4A5A"/>
+            <Setter Property="Padding" Value="12,10"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="CaretBrush" Value="White"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TextBox">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="8" BorderThickness="{TemplateBinding BorderThickness}"
+                                BorderBrush="{TemplateBinding BorderBrush}">
+                            <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style TargetType="PasswordBox" x:Key="PasswordStyle">
+            <Setter Property="Background" Value="#3A3A4A"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#4A4A5A"/>
+            <Setter Property="Padding" Value="12,10"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="PasswordBox">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="8" BorderThickness="{TemplateBinding BorderThickness}"
+                                BorderBrush="{TemplateBinding BorderBrush}">
+                            <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style TargetType="Button" x:Key="RegBtnStyle">
+            <Setter Property="Background" Value="#6C63FF"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Height" Value="50"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Margin" Value="0,25,0,15"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="12" Padding="20,0">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#7B73FF"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style TargetType="TextBlock" x:Key="LabelStyle">
+            <Setter Property="Foreground" Value="#A0A0B0"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Margin" Value="0,10,0,2"/>
+        </Style>
+
+        <Style TargetType="TextBlock" x:Key="ErrorStyle">
+            <Setter Property="Foreground" Value="#FF6B6B"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="Margin" Value="0,0,0,5"/>
+            <Setter Property="Visibility" Value="Collapsed"/>
+        </Style>
+
+        <Style TargetType="Button" x:Key="EyeButton">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#A0A0B0"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Padding" Value="8,0"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="40">
+            <TextBlock Text="Создание аккаунта" FontSize="28" FontWeight="Bold" 
+                       Foreground="White" HorizontalAlignment="Center" Margin="0,0,0,25"/>
+
+            <TextBlock Text="Имя" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorFirstName" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="FirstNameBox" Style="{StaticResource InputStyle}" 
+                     LostFocus="FirstNameBox_LostFocus" TextChanged="FirstNameBox_TextChanged"/>
+
+            <TextBlock Text="Фамилия" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorLastName" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="LastNameBox" Style="{StaticResource InputStyle}" 
+                     LostFocus="LastNameBox_LostFocus" TextChanged="LastNameBox_TextChanged"/>
+
+            <TextBlock Text="Дата рождения (дд.мм.гг)" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorBirthday" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="BirthdayBox" Style="{StaticResource InputStyle}" 
+                     Tag="Пример: 22.02.26"
+                     LostFocus="BirthdayBox_LostFocus" TextChanged="BirthdayBox_TextChanged"/>
+
+            <TextBlock Text="Email" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorEmail" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="EmailBox" Style="{StaticResource InputStyle}" 
+                     LostFocus="EmailBox_LostFocus" TextChanged="EmailBox_TextChanged"/>
+
+            <TextBlock Text="Пароль" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorPassword" Style="{StaticResource ErrorStyle}"/>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <PasswordBox x:Name="PasswordBox" Style="{StaticResource PasswordStyle}" 
+                             LostFocus="PasswordBox_LostFocus" PasswordChanged="PasswordBox_PasswordChanged"/>
+                <Button Grid.Column="1" Content="👁" Style="{StaticResource EyeButton}"
+                        Click="TogglePasswordVisibility" Tag="PasswordBox"/>
+            </Grid>
+
+            <TextBlock Text="Подтверждение пароля" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorConfirmPassword" Style="{StaticResource ErrorStyle}"/>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <PasswordBox x:Name="ConfirmPasswordBox" Style="{StaticResource PasswordStyle}" 
+                             LostFocus="ConfirmPasswordBox_LostFocus" PasswordChanged="ConfirmPasswordBox_PasswordChanged"/>
+                <Button Grid.Column="1" Content="👁" Style="{StaticResource EyeButton}"
+                        Click="TogglePasswordVisibility" Tag="ConfirmPasswordBox"/>
+            </Grid>
+
+            <TextBlock Text="Номер телефона" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorPhone" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="PhoneBox" Style="{StaticResource InputStyle}" 
+                     Tag="Пример: +7 (999) 123-45-67"
+                     LostFocus="PhoneBox_LostFocus" TextChanged="PhoneBox_TextChanged"/>
+
+            <TextBlock Text="Отдел" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorDepartment" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="DepartmentBox" Style="{StaticResource InputStyle}"
+                     LostFocus="DepartmentBox_LostFocus" TextChanged="DepartmentBox_TextChanged"/>
+
+            <TextBlock Text="Должность" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorPosition" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="PositionBox" Style="{StaticResource InputStyle}"
+                     LostFocus="PositionBox_LostFocus" TextChanged="PositionBox_TextChanged"/>
+
+            <TextBlock Text="Зарплата" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorSalary" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="SalaryBox" Style="{StaticResource InputStyle}" 
+                     LostFocus="SalaryBox_LostFocus" TextChanged="SalaryBox_TextChanged"/>
+
+            <TextBlock Text="Дата приема на работу (дд.мм.гг)" Style="{StaticResource LabelStyle}"/>
+            <TextBlock x:Name="ErrorHireDate" Style="{StaticResource ErrorStyle}"/>
+            <TextBox x:Name="HireDateBox" Style="{StaticResource InputStyle}" 
+                     Tag="Пример: 15.03.25"
+                     LostFocus="HireDateBox_LostFocus" TextChanged="HireDateBox_TextChanged"/>
+
+            <CheckBox x:Name="IsAdminBox" Content="Права администратора" 
+                      Foreground="#A0A0B0" Margin="0,15,0,20" FontSize="14"/>
+
+            <Button Content="ЗАРЕГИСТРИРОВАТЬСЯ" Style="{StaticResource RegBtnStyle}"
+                    Click="RegisterBtn_Click"/>
+
+            <TextBlock Text="Уже есть аккаунт? Войти" Foreground="#6C63FF" 
+                       HorizontalAlignment="Center" Margin="0,10,0,0" 
+                       Cursor="Hand" MouseDown="SignInLink_Click"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

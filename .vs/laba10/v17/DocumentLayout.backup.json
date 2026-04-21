@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CowPl\\source\\repos\\laba10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10.libr\\emailservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|solutionrelative:laba10.libr\\emailservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\resetwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\resetwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\resetwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\resetwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\homewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\homewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10.libr\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|solutionrelative:laba10.libr\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10\\homewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EF7A8D-B792-4196-A308-B5076222CCFA}|laba10\\laba10.csproj|solutionrelative:laba10\\homewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10.libr\\managercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|solutionrelative:laba10.libr\\managercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|c:\\users\\cowpl\\source\\repos\\laba10\\laba10.libr\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC29B0B1-A96B-4095-9DA4-5A725D7620FE}|laba10.Libr\\laba10.Libr.csproj|solutionrelative:laba10.libr\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "laba10\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\LoginWindow.xaml",
+              "RelativeToolTip": "laba10\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-16T20:23:44.697Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResetWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\ResetWindow.xaml.cs",
+              "RelativeDocumentMoniker": "laba10\\ResetWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\ResetWindow.xaml.cs",
+              "RelativeToolTip": "laba10\\ResetWindow.xaml.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAiwOIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:16:22.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailServices.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\EmailServices.cs",
+              "RelativeDocumentMoniker": "laba10.Libr\\EmailServices.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\EmailServices.cs",
+              "RelativeToolTip": "laba10.Libr\\EmailServices.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:10:39.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResetWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\ResetWindow.xaml",
+              "RelativeDocumentMoniker": "laba10\\ResetWindow.xaml",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\ResetWindow.xaml",
+              "RelativeToolTip": "laba10\\ResetWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T16:09:27.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\HomeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "laba10\\HomeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\HomeWindow.xaml.cs",
+              "RelativeToolTip": "laba10\\HomeWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:04:52.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\HomeWindow.xaml",
+              "RelativeDocumentMoniker": "laba10\\HomeWindow.xaml",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\HomeWindow.xaml",
+              "RelativeToolTip": "laba10\\HomeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T13:01:29.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "laba10\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "laba10\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAADwv4sAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T19:19:21.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Microsoft.NET.EolTargetFrameworks.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.311\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAnwB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-16T16:43:51.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "laba10\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\MainWindow.xaml",
+              "RelativeToolTip": "laba10\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-16T15:47:29.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "laba10\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "laba10\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAkwFYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T15:16:20.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "laba10.Libr\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\PasswordHasher.cs",
+              "RelativeToolTip": "laba10.Libr\\PasswordHasher.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowBIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:46:41.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManagerContext.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\ManagerContext.cs",
+              "RelativeDocumentMoniker": "laba10.Libr\\ManagerContext.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\ManagerContext.cs",
+              "RelativeToolTip": "laba10.Libr\\ManagerContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:22:49.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\Manager.cs",
+              "RelativeDocumentMoniker": "laba10.Libr\\Manager.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\laba10\\laba10.Libr\\Manager.cs",
+              "RelativeToolTip": "laba10.Libr\\Manager.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wB4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T10:55:52.079Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

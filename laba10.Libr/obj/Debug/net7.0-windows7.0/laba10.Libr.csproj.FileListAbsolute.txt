@@ -1,0 +1,13 @@
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\bin\Debug\net7.0-windows7.0\laba10.Libr.deps.json
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\bin\Debug\net7.0-windows7.0\laba10.Libr.dll
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\bin\Debug\net7.0-windows7.0\laba10.Libr.pdb
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.csproj.AssemblyReference.cache
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.AssemblyInfoInputs.cache
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.AssemblyInfo.cs
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.csproj.CoreCompileInputs.cache
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.sourcelink.json
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.dll
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\refint\laba10.Libr.dll
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\laba10.Libr.pdb
+C:\Users\CowPl\source\repos\laba10\laba10.Libr\obj\Debug\net7.0-windows7.0\ref\laba10.Libr.dll
