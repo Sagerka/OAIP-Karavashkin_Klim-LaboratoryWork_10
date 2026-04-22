@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("laba10.Libr")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+856cdb55e909d0eec6d0d0f376b5c87e2d8facc6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d69cc7915fbc0a293c59c958415387cad2824f7")]
 [assembly: System.Reflection.AssemblyProductAttribute("laba10.Libr")]
 [assembly: System.Reflection.AssemblyTitleAttribute("laba10.Libr")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -116,7 +116,7 @@ namespace laba10 {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/laba10;V1.0.0.0;component/resetwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/laba10;component/resetwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\ResetWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

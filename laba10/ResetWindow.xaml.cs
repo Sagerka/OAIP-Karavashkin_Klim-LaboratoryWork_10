@@ -63,7 +63,7 @@ namespace laba10
                 _userEmail = email;
                 _codeGeneratedTime = DateTime.Now;
 
-                MessageBox.Show($"Код отправлен на {email}", "Успех",
+                MessageBox.Show($"Код отправлен на {email}", "Успешно",
                     MessageBoxButton.OK, MessageBoxImage.Information);
 
                 
@@ -74,7 +74,7 @@ namespace laba10
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Ошибка отправки: {ex.Message}", "Сбой",
+                MessageBox.Show($"Ошибка отправки: {ex.Message}", "Ошибка",
                     MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
@@ -130,7 +130,7 @@ namespace laba10
                 return;
             }
 
-            // Обновление пароля в БД
+            // Обновление пароля в бд
             try
             {
                 var ctx = ManagerContext.GetContext();
@@ -147,7 +147,7 @@ namespace laba10
                 user.Password = PasswordHasher.HashingPassword(newPassword);
                 ctx.SaveChanges();
 
-                MessageBox.Show("Пароль успешно изменён! Теперь вы можете войти.", "Успех",
+                MessageBox.Show("Пароль успешно изменён! Теперь вы можете войти", "Успешно",
                     MessageBoxButton.OK, MessageBoxImage.Information);
 
                 new LoginWindow().Show();
@@ -155,7 +155,7 @@ namespace laba10
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Ошибка: {ex.Message}", "Сбой",
+                MessageBox.Show($"Ошибка: {ex.Message}", "Ошибка",
                     MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }

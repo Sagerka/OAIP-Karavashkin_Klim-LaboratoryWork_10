@@ -1,36 +1,19 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
 using laba10.Libr;
-using System.Text.RegularExpressions;
 
 namespace laba10
 {
-
     public partial class LoginWindow : Window
     {
         private readonly SolidColorBrush ErrorBrush = new SolidColorBrush(Color.FromRgb(255, 107, 107));
         private readonly SolidColorBrush SuccessBrush = new SolidColorBrush(Color.FromRgb(74, 74, 90));
 
-        
-        private bool IsValidEmail(string email) =>
-            !string.IsNullOrWhiteSpace(email) &&
-            Regex.IsMatch(email.Trim(), @"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$");
+        public LoginWindow() => InitializeComponent();
 
-        public LoginWindow()
-        {
-            InitializeComponent();
-        }
         private void ShowError(string msg)
         {
             ErrorBlock.Text = msg;
@@ -38,6 +21,7 @@ namespace laba10
             EmailBox.BorderBrush = ErrorBrush;
             PasswordBox.BorderBrush = ErrorBrush;
         }
+
         private void HideError()
         {
             ErrorBlock.Visibility = Visibility.Collapsed;
@@ -48,65 +32,53 @@ namespace laba10
         private void LoginBtn_Click(object sender, RoutedEventArgs e)
         {
             string email = EmailBox.Text.Trim();
-           
-            string password = PasswordBox.Password.Trim();
+            string password = PasswordBox.Password; // .Trim() убран — пробелы могут быть частью пароля
 
-            if (string.IsNullOrWhiteSpace(email))
-            {
-                ShowError("Поле обязательно"); return;
-            }
-          
-            if (!IsValidEmail(email))
-            {
-                ShowError("Некорректный формат email"); return;
-            }
-            if (string.IsNullOrWhiteSpace(password))
-            {
-                ShowError("Введите пароль"); return;
-            }
+            var (emailValid, emailError) = Validator.ValidateEmail(email);
+            if (!emailValid) { ShowError(emailError); return; }
+
+            var (pwdValid, pwdError) = Validator.ValidatePassword(password);
+            if (!pwdValid) { ShowError(pwdError); return; }
+
             HideError();
 
             var context = ManagerContext.GetContext();
             var user = context.Managers.FirstOrDefault(u => u.Email == email);
 
-            if (user == null)
-            {
-                ShowError("Пользователь с таким Email не найден");
-                return;
-            }
+            if (user == null) { ShowError("Пользователь с таким Email не найден"); return; }
 
             if (PasswordHasher.VerifyPassword(password, user.Password))
             {
                 new HomeWindow(user).Show();
                 this.Close();
             }
-            else
-            {
-                ShowError("Неверный пароль");
-            }
+            else { ShowError("Неверный пароль"); }
         }
 
         private void EmailBox_LostFocus(object sender, RoutedEventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(EmailBox.Text)) { ShowError("Поле обязательно"); return; }
-            if (!IsValidEmail(EmailBox.Text)) { ShowError("Некорректный формат email"); return; }
+            var (isValid, error) = Validator.ValidateEmail(EmailBox.Text);
+            if (!isValid) { ShowError(error); return; }
             HideError();
         }
 
         private void EmailBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (!string.IsNullOrWhiteSpace(EmailBox.Text) && IsValidEmail(EmailBox.Text)) HideError();
+            var (isValid, _) = Validator.ValidateEmail(EmailBox.Text);
+            if (isValid) HideError();
         }
 
         private void PasswordBox_LostFocus(object sender, RoutedEventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(PasswordBox.Password)) { ShowError("Введите пароль"); return; }
+            var (isValid, error) = Validator.ValidatePassword(PasswordBox.Password);
+            if (!isValid) { ShowError(error); return; }
             HideError();
         }
 
         private void PasswordBox_PasswordChanged(object sender, RoutedEventArgs e)
         {
-            if (!string.IsNullOrWhiteSpace(PasswordBox.Password)) HideError();
+            var (isValid, _) = Validator.ValidatePassword(PasswordBox.Password);
+            if (isValid) HideError();
         }
 
         private void RegisterLink_Click(object sender, MouseButtonEventArgs e)
@@ -114,23 +86,21 @@ namespace laba10
             new MainWindow().Show();
             this.Close();
         }
+
         private void ForgotPassword_Click(object sender, MouseButtonEventArgs e)
         {
             new ResetWindow().Show();
             this.Close();
         }
-        // ===== НОВОЕ: переключение видимости пароля =====
+
         private void TogglePasswordVisibility(object sender, RoutedEventArgs e)
         {
             if (sender is Button button && button.Tag is string name)
             {
                 var pwd = FindName(name) as PasswordBox;
                 if (pwd == null) return;
-
                 var grid = pwd.Parent as Grid;
                 if (grid == null) return;
-
-                // Ищем или создаём TextBox для отображения пароля
                 var txt = grid.Children.OfType<TextBox>().FirstOrDefault();
                 if (txt == null)
                 {
@@ -148,23 +118,8 @@ namespace laba10
                     Grid.SetColumn(txt, 0);
                     grid.Children.Insert(0, txt);
                 }
-
-                // Переключаем видимость
-                if (pwd.Visibility == Visibility.Visible)
-                {
-                    txt.Text = pwd.Password;
-                    pwd.Visibility = Visibility.Collapsed;
-                    txt.Visibility = Visibility.Visible;
-                    button.Content = "🍪"; // иконка "скрыть"
-                }
-                else
-                {
-                    pwd.Password = txt.Text;
-                    txt.Visibility = Visibility.Collapsed;
-                    pwd.Visibility = Visibility.Visible;
-                    button.Content = "👁"; // иконка "показать"
-                    pwd.Focus();
-                }
+                if (pwd.Visibility == Visibility.Visible) { txt.Text = pwd.Password; pwd.Visibility = Visibility.Collapsed; txt.Visibility = Visibility.Visible; button.Content = "🍪"; }
+                else { pwd.Password = txt.Text; txt.Visibility = Visibility.Collapsed; pwd.Visibility = Visibility.Visible; button.Content = "👁"; pwd.Focus(); }
             }
         }
     }
